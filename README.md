@@ -12,7 +12,7 @@ I used SQL to clean the data and Power BI to make a nice dashboard for the manag
 ---
 
 ## Files in this project
-*   `schema.sql` - The SQL code that creates the database and cleans the data.
+*   `master_warehouse_query.sql` - The SQL code that creates the database and cleans the data.
 *   `Warehouse_Operations_Dashboard.pbix` - The Power BI dashboard.
 *   `README.md` - This file with the project details.
 
